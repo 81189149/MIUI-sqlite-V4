@@ -1,0 +1,9 @@
+# 临时文件
+.screenshots/
+*.log
+
+# 模块运行时生成的状态文件（不会在源码仓库出现）
+.next_run
+.run_state
+.config_synced
+.bak
