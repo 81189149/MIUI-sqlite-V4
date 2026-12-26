@@ -40,10 +40,15 @@ fi
 }
 
 #获取酷安名称
+#注意：Magisk 安装环境(magiskd 上下文)受 SELinux 限制，通常读不到 /data/data 下的应用私有目录，
+#      读不到时安静跳过即可，不要让 grep 的报错污染安装界面
 function get_coolapk_user_name(){
-for i in /data/user/0/com.coolapk.market/shared_prefs/*preferences*.xml
+for i in /data/user/0/com.coolapk.market/shared_prefs/*preferences*.xml \
+         /data/data/com.coolapk.market/shared_prefs/*preferences*.xml \
+         /data/user_de/0/com.coolapk.market/shared_prefs/*preferences*.xml
 do
-	username="$(grep '<string name="username">' "${i}" | sed 's/.*"username">//g;s/<.*//g')"
+	test -r "${i}" 2>/dev/null || continue
+	username="$(grep '<string name="username">' "${i}" 2>/dev/null | sed 's/.*"username">//g;s/<.*//g')"
 	if [[ -n "${username}" ]];then
 	 echo "${username}"
 	 break
@@ -53,7 +58,7 @@ done
 
 #获取github用户名
 function get_github_user(){
-local github_name="$(dumpsys content | grep -Eo 'Account[[:space:]].*u[0-9]{1,3}.*com\.github\.android' | sed 's/Account[[:space:]]//g;s/[[:space:]]u[0-9].*//g' | sort -u | head -n 1)"
+local github_name="$(dumpsys content 2>/dev/null | grep -Eo 'Account[[:space:]].*u[0-9]{1,3}.*com\.github\.android' 2>/dev/null | sed 's/Account[[:space:]]//g;s/[[:space:]]u[0-9].*//g' | sort -u | head -n 1)"
 echo "${github_name}"
 }
 
