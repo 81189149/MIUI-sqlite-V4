@@ -1,6 +1,6 @@
 #!/system/bin/sh
 #编写作者：@jack
-#gitee主页https://gitee.com/keytoolazy/mapdepot
+#git主页https://github.com/81189149/MIUI-sqlite-V4
 
 id="$(echo "${0%/*}" | cut -d'/' -f5)"
 Magisk_mod=$(grep -w -q 'lite_modules' /data/adb/magisk/util_functions.sh && echo "lite_modules" || echo "modules")

@@ -11,7 +11,7 @@ name=MIUI步数修改附加模块
 version=v1
 versionCode=1
 author=@jack
-description=手动停用该模块，可以暂停步数模块运行！
+description="手动停用该模块，可以暂停步数模块运行！"
 key
 
 cat << "key" > "$MODPATH/service.sh"

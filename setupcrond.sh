@@ -5,7 +5,7 @@ id="$id"
 Magisk_mod=$(grep -w -q 'lite_modules' /data/adb/magisk/util_functions.sh && echo "lite_modules" || echo "modules")
 key_MODPATH="/data/adb/$Magisk_mod/$id"
 
-#crond配置文件
+#crond配置文件.
 crond_file="$MODPATH/crond/root"
 
 

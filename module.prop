@@ -2,6 +2,6 @@ id=steps_sqlite_MIUI_key
 name=MIUI步数修改(sqlite版)
 version=v5
 versionCode=5
-author=@jack
+author=@jack(配置路径android/步数管理配置)
 description=修改MIUI/澎湃(HyperOS)步数，适配HyperOS 4.0。
 

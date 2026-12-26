@@ -3,7 +3,7 @@
 #模块目录：安装时 setupcrond.sh 会注入绝对路径的 MODPATH，这里兜底按脚本自身位置推算
 MODPATH="${MODPATH:-${0%/*}/..}"
 
-#状态文件：记录当前运行状态(idle窗口外/active窗口内/capped已达上限)，跨天自动重置
+#状态文件：记录当前运行状态(idle窗口外/active窗口内/capped已达上限) ，跨天自动重置
 STATE_FILE="${MODPATH}/.run_state"
 
 #配置文件：优先读取 sdcard 上的用户配置，缺失时回退模块内置配置

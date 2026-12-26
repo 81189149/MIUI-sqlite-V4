@@ -61,13 +61,14 @@ echo "${github_name}"
 function hello_master(){
 	echo ""
 if test -n "$(getprop persist.sys.device_name)" ;then
-	echo "－ ●您好！"$(getprop persist.sys.device_name)"！●"
-elif test "$(get_coolapk_user_name)" != "" ;then
+	echo "－ ●"$(getprop persist.sys.device_name)"！●"
+fi
+if test "$(get_coolapk_user_name)" != "" ;then
 	echo "－ ●您好！"$(get_coolapk_user_name)"！●"
 elif [[ -n "$(get_github_user)" ]];then
 	echo "－ ●您好！"$(get_github_user)"！●"
 elif test -n "$(pm list users | cut -d : -f2 )" ;then
-	echo - ●您好！ $(pm list users | cut -d : -f2 )！●
+	echo "－ ●您好！$(pm list users | cut -d : -f2 )！●"
 fi
 	echo "－ ●欢迎使用本模块！●"
 	get_magisk_lite
