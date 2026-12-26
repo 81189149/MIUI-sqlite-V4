@@ -14,7 +14,7 @@ for i in $MODPATH/crond/*.sh
 do
 name="${i##*/}"
 sed -i "1i #!/system/bin/sh" "$i"
-sed -i "2i #@coolapk 1007" "$i"
+sed -i "2i #@jack" "$i"
 sed -i "3i MODPATH="$key_MODPATH"" "$i"
 sed -i "4i export PATH=\$MODPATH/busybox:\$PATH" "$i"
 #固定每分钟触发，开始/结束/间隔时间改由 steps.sh 运行时判断

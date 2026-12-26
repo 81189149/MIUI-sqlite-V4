@@ -10,7 +10,7 @@ id=steps_MIUI_key
 name=MIUI步数修改附加模块
 version=v1
 versionCode=1
-author=@coolapk 10007
+author=@jack
 description=手动停用该模块，可以暂停步数模块运行！
 key
 

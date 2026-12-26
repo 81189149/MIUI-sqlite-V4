@@ -1,4 +1,4 @@
-#@coolapk 1007
+#@jack
 
 #模块目录：安装时 setupcrond.sh 会注入绝对路径的 MODPATH，这里兜底按脚本自身位置推算
 MODPATH="${MODPATH:-${0%/*}/..}"

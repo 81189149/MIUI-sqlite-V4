@@ -1,5 +1,5 @@
 #!/system/bin/sh
-#编写作者：@coolapk 10007
+#编写作者：@jack
 #gitee主页https://gitee.com/keytoolazy/mapdepot
 
 id="$(echo "${0%/*}" | cut -d'/' -f5)"
